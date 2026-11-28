@@ -1,7 +1,7 @@
 {
 "_note":"این فایل به‌صورت خودکار با scripts/aparat_sync.py ساخته می‌شود.",
 "channel":"goharimanesh",
-"generated":"2026-11-28T07:55:06Z",
+"generated":"2026-11-28T20:09:54Z",
 "count":789,
 "series":[
 {
@@ -650,7 +650,7 @@
 "jkqx5sa",
 "jzk7c17"
 ],
-"views":1791,
+"views":1792,
 "duration":25669
 },
 {
@@ -958,7 +958,7 @@
 {
 "uid":"jzk7c17",
 "title":"سیستم‌های اندازه‌گیری و کنترل | جلسه 12: سنسور اندازه گیری دبی سیالات",
-"views":7,
+"views":8,
 "likes":0,
 "duration":1361,
 "tags":[],
@@ -994,7 +994,7 @@
 {
 "uid":"yvdan7p",
 "title":"مدل سازی بک ربات تک چرخ با استفاده از هوش مصنوعی ADAM",
-"views":15,
+"views":16,
 "likes":0,
 "duration":89,
 "tags":[],
@@ -1527,7 +1527,7 @@
 {
 "uid":"brd7z0z",
 "title":"جلسه اول هوش مصنوعی: نقشه راه در  مهندس مکانیک (مقدمه)",
-"views":39,
+"views":40,
 "likes":0,
 "duration":1346,
 "tags":[
