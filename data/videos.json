@@ -1,7 +1,7 @@
 {
 "_note":"این فایل به‌صورت خودکار با scripts/aparat_sync.py ساخته می‌شود.",
 "channel":"goharimanesh",
-"generated":"2026-11-29T07:33:11Z",
+"generated":"2026-11-29T20:35:57Z",
 "count":789,
 "series":[
 {
@@ -1410,7 +1410,7 @@
 {
 "uid":"kbwws55",
 "title":"جلسه هفتم هوش مصنوعی: تحلیل داده و طراحی آزمایش",
-"views":19,
+"views":20,
 "likes":1,
 "duration":1437,
 "tags":[],
