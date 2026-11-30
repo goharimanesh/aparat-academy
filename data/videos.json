@@ -1,7 +1,7 @@
 {
 "_note":"این فایل به‌صورت خودکار با scripts/aparat_sync.py ساخته می‌شود.",
 "channel":"goharimanesh",
-"generated":"2026-11-29T20:35:57Z",
+"generated":"2026-11-30T08:30:49Z",
 "count":789,
 "series":[
 {
@@ -621,7 +621,7 @@
 "hna2566",
 "oeb53l4"
 ],
-"views":1841,
+"views":1842,
 "duration":28140
 },
 {
@@ -1190,7 +1190,7 @@
 {
 "uid":"rlv920k",
 "title":"پادکست جلسه دوم درس ریاضی مهندسی پیشرفته: مقدمه ای بر پردازش سیگنال",
-"views":13,
+"views":14,
 "likes":0,
 "duration":910,
 "tags":[],
