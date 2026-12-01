@@ -1,7 +1,7 @@
 {
 "_note":"این فایل به‌صورت خودکار با scripts/aparat_sync.py ساخته می‌شود.",
 "channel":"goharimanesh",
-"generated":"2026-11-30T08:30:49Z",
+"generated":"2026-12-01T02:16:05Z",
 "count":789,
 "series":[
 {
@@ -650,7 +650,7 @@
 "jkqx5sa",
 "jzk7c17"
 ],
-"views":1792,
+"views":1794,
 "duration":25669
 },
 {
@@ -958,7 +958,7 @@
 {
 "uid":"jzk7c17",
 "title":"سیستم‌های اندازه‌گیری و کنترل | جلسه 12: سنسور اندازه گیری دبی سیالات",
-"views":8,
+"views":9,
 "likes":0,
 "duration":1361,
 "tags":[],
@@ -974,7 +974,7 @@
 {
 "uid":"jkqx5sa",
 "title":"سیستم‌های اندازه‌گیری و کنترل | جلسه 11: سنسورهای مجاورتی",
-"views":7,
+"views":8,
 "likes":0,
 "duration":1057,
 "tags":[
@@ -1527,7 +1527,7 @@
 {
 "uid":"brd7z0z",
 "title":"جلسه اول هوش مصنوعی: نقشه راه در  مهندس مکانیک (مقدمه)",
-"views":40,
+"views":41,
 "likes":0,
 "duration":1346,
 "tags":[
