@@ -1,7 +1,7 @@
 {
 "_note":"این فایل به‌صورت خودکار با scripts/aparat_sync.py ساخته می‌شود.",
 "channel":"goharimanesh",
-"generated":"2026-12-09T11:31:48Z",
+"generated":"2026-12-10T03:10:26Z",
 "count":790,
 "series":[
 {
@@ -651,7 +651,7 @@
 "jzk7c17",
 "izxe7xk"
 ],
-"views":1851,
+"views":1852,
 "duration":26987
 },
 {
@@ -991,7 +991,7 @@
 {
 "uid":"jkqx5sa",
 "title":"سیستم‌های اندازه‌گیری و کنترل | جلسه 11: سنسورهای مجاورتی",
-"views":11,
+"views":12,
 "likes":0,
 "duration":1057,
 "tags":[
@@ -1011,7 +1011,7 @@
 {
 "uid":"yvdan7p",
 "title":"مدل سازی بک ربات تک چرخ با استفاده از هوش مصنوعی ADAM",
-"views":18,
+"views":19,
 "likes":0,
 "duration":89,
 "tags":[],
@@ -1427,7 +1427,7 @@
 {
 "uid":"kbwws55",
 "title":"جلسه هفتم هوش مصنوعی: تحلیل داده و طراحی آزمایش",
-"views":29,
+"views":32,
 "likes":1,
 "duration":1437,
 "tags":[],
