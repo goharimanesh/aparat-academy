@@ -1,7 +1,7 @@
 {
 "_note":"این فایل به‌صورت خودکار با scripts/aparat_sync.py ساخته می‌شود.",
 "channel":"goharimanesh",
-"generated":"2026-12-13T04:32:08Z",
+"generated":"2026-12-13T21:44:14Z",
 "count":790,
 "series":[
 {
@@ -97,7 +97,7 @@
 "rgb4ggn",
 "nxhpri0"
 ],
-"views":36365,
+"views":36366,
 "duration":22081
 },
 {
@@ -599,32 +599,6 @@
 "duration":6289
 },
 {
-"id":"aem-1405",
-"title":"ریاضی مهندسی پیشرفته (کارشناسی ارشد)",
-"count":16,
-"cat":"math",
-"uids":[
-"xznn8y3",
-"zvl29d0",
-"chul8li",
-"dlc3b15",
-"pfi159q",
-"rnzra7f",
-"vcc6h3p",
-"gpn4o23",
-"ujvy8pm",
-"uql72xg",
-"bzxix31",
-"uih1j23",
-"mkx2b85",
-"rlv920k",
-"hna2566",
-"oeb53l4"
-],
-"views":1862,
-"duration":28140
-},
-{
 "id":"measure",
 "title":"سیستم‌های اندازه‌گیری و سنسورها",
 "count":20,
@@ -651,8 +625,34 @@
 "jzk7c17",
 "izxe7xk"
 ],
-"views":1860,
+"views":1863,
 "duration":26987
+},
+{
+"id":"aem-1405",
+"title":"ریاضی مهندسی پیشرفته (کارشناسی ارشد)",
+"count":16,
+"cat":"math",
+"uids":[
+"xznn8y3",
+"zvl29d0",
+"chul8li",
+"dlc3b15",
+"pfi159q",
+"rnzra7f",
+"vcc6h3p",
+"gpn4o23",
+"ujvy8pm",
+"uql72xg",
+"bzxix31",
+"uih1j23",
+"mkx2b85",
+"rlv920k",
+"hna2566",
+"oeb53l4"
+],
+"views":1863,
+"duration":28140
 },
 {
 "id":"python",
@@ -975,7 +975,7 @@
 {
 "uid":"jzk7c17",
 "title":"سیستم‌های اندازه‌گیری و کنترل | جلسه 12: سنسور اندازه گیری دبی سیالات",
-"views":22,
+"views":24,
 "likes":0,
 "duration":1361,
 "tags":[],
@@ -991,7 +991,7 @@
 {
 "uid":"jkqx5sa",
 "title":"سیستم‌های اندازه‌گیری و کنترل | جلسه 11: سنسورهای مجاورتی",
-"views":13,
+"views":14,
 "likes":0,
 "duration":1057,
 "tags":[
@@ -1091,7 +1091,7 @@
 {
 "uid":"pfwrkqc",
 "title":"کار با ADAM-AI: شروع دنیای هوش مصنوعی نرم افزارهای حرفه ای طراحی مهندسی",
-"views":14,
+"views":15,
 "likes":0,
 "duration":936,
 "tags":[
@@ -1157,7 +1157,7 @@
 {
 "uid":"hna2566",
 "title":"پادکست جلسه سوم درس ریاضی مهندسی پیشرفته: مفاهیم کلیدی جبر خطی",
-"views":21,
+"views":22,
 "likes":0,
 "duration":4322,
 "tags":[
@@ -1355,7 +1355,7 @@
 {
 "uid":"nxhpri0",
 "title":"بخش تکمیلی جلسه هفتم هوش مصنوعی: مثال های عینی و دقیق برای طراحی آزمایش به روش تاگوچی",
-"views":21,
+"views":22,
 "likes":0,
 "duration":1199,
 "tags":[
@@ -1427,7 +1427,7 @@
 {
 "uid":"kbwws55",
 "title":"جلسه هفتم هوش مصنوعی: تحلیل داده و طراحی آزمایش",
-"views":35,
+"views":36,
 "likes":1,
 "duration":1437,
 "tags":[],
@@ -1443,7 +1443,7 @@
 {
 "uid":"zya7636",
 "title":"جلسه ششم هوش مصنوعی: جنگل تصادفی",
-"views":39,
+"views":40,
 "likes":1,
 "duration":1123,
 "tags":[
@@ -1544,7 +1544,7 @@
 {
 "uid":"brd7z0z",
 "title":"جلسه اول هوش مصنوعی: نقشه راه در  مهندس مکانیک (مقدمه)",
-"views":50,
+"views":51,
 "likes":0,
 "duration":1346,
 "tags":[
