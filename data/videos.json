@@ -1,7 +1,7 @@
 {
 "_note":"این فایل به‌صورت خودکار با scripts/aparat_sync.py ساخته می‌شود.",
 "channel":"goharimanesh",
-"generated":"2026-12-13T21:44:14Z",
+"generated":"2026-12-14T14:15:27Z",
 "count":790,
 "series":[
 {
@@ -625,7 +625,7 @@
 "jzk7c17",
 "izxe7xk"
 ],
-"views":1863,
+"views":1864,
 "duration":26987
 },
 {
@@ -938,7 +938,7 @@
 "tef53n4",
 "jzvouam"
 ],
-"views":196,
+"views":197,
 "duration":6024
 },
 {
@@ -1011,7 +1011,7 @@
 {
 "uid":"yvdan7p",
 "title":"مدل سازی بک ربات تک چرخ با استفاده از هوش مصنوعی ADAM",
-"views":20,
+"views":21,
 "likes":0,
 "duration":89,
 "tags":[],
@@ -1223,7 +1223,7 @@
 {
 "uid":"pulb666",
 "title":"پادکست جلسه دوم مکاترونیک 1: اصول سامانه های الکترومکانیکی",
-"views":9,
+"views":10,
 "likes":0,
 "duration":806,
 "tags":[],
@@ -1239,7 +1239,7 @@
 {
 "uid":"nsdx491",
 "title":"سیستم‌های اندازه‌گیری و کنترل | جلسه 8: اندازه گیری دما",
-"views":13,
+"views":14,
 "likes":0,
 "duration":926,
 "tags":[
@@ -1323,7 +1323,7 @@
 {
 "uid":"rpx2mue",
 "title":"پادکست جلسه اول مکاترونیک1: نقشه راه",
-"views":30,
+"views":31,
 "likes":1,
 "duration":895,
 "tags":[],
@@ -1443,7 +1443,7 @@
 {
 "uid":"zya7636",
 "title":"جلسه ششم هوش مصنوعی: جنگل تصادفی",
-"views":40,
+"views":41,
 "likes":1,
 "duration":1123,
 "tags":[
