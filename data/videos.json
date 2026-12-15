@@ -1,8 +1,8 @@
 {
 "_note":"این فایل به‌صورت خودکار با scripts/aparat_sync.py ساخته می‌شود.",
 "channel":"goharimanesh",
-"generated":"2026-12-14T14:15:27Z",
-"count":790,
+"generated":"2026-12-15T13:59:19Z",
+"count":791,
 "series":[
 {
 "id":"endnote",
@@ -97,7 +97,7 @@
 "rgb4ggn",
 "nxhpri0"
 ],
-"views":36366,
+"views":36367,
 "duration":22081
 },
 {
@@ -601,7 +601,7 @@
 {
 "id":"measure",
 "title":"سیستم‌های اندازه‌گیری و سنسورها",
-"count":20,
+"count":21,
 "cat":"sensing",
 "uids":[
 "e52l3c9",
@@ -623,10 +623,11 @@
 "cssp5c1",
 "jkqx5sa",
 "jzk7c17",
-"izxe7xk"
+"izxe7xk",
+"ddk3a12"
 ],
-"views":1864,
-"duration":26987
+"views":1873,
+"duration":27976
 },
 {
 "id":"aem-1405",
@@ -957,6 +958,26 @@
 ],
 "videos":[
 {
+"uid":"ddk3a12",
+"title":"سیستم‌های اندازه‌گیری و کنترل | جلسه 16:  آشنایی با مدیاپایپ",
+"views":0,
+"likes":0,
+"duration":989,
+"tags":[
+"مدیاپایپ",
+"پردازش تصو",
+"medipipe"
+],
+"desc":"",
+"poster":"https://static.cdn.asset.aparat.com/avt/74781441-9370-l__7319.jpg?width=900&quality=90&secret=PpXgALNpF5nPZp_VAJf5tA",
+"aparat_cat":"تحصیلات و یادگیری",
+"jdate":"1405/09/24",
+"time":"16:20",
+"ts":140509241620,
+"cat":"sensing",
+"series":"measure"
+},
+{
 "uid":"izxe7xk",
 "title":"سیستم‌های اندازه‌گیری و کنترل | جلسه 13: سنسور اثر هال",
 "views":15,
@@ -975,7 +996,7 @@
 {
 "uid":"jzk7c17",
 "title":"سیستم‌های اندازه‌گیری و کنترل | جلسه 12: سنسور اندازه گیری دبی سیالات",
-"views":24,
+"views":31,
 "likes":0,
 "duration":1361,
 "tags":[],
@@ -991,7 +1012,7 @@
 {
 "uid":"jkqx5sa",
 "title":"سیستم‌های اندازه‌گیری و کنترل | جلسه 11: سنسورهای مجاورتی",
-"views":14,
+"views":16,
 "likes":0,
 "duration":1057,
 "tags":[
@@ -1355,7 +1376,7 @@
 {
 "uid":"nxhpri0",
 "title":"بخش تکمیلی جلسه هفتم هوش مصنوعی: مثال های عینی و دقیق برای طراحی آزمایش به روش تاگوچی",
-"views":22,
+"views":23,
 "likes":0,
 "duration":1199,
 "tags":[
@@ -1427,7 +1448,7 @@
 {
 "uid":"kbwws55",
 "title":"جلسه هفتم هوش مصنوعی: تحلیل داده و طراحی آزمایش",
-"views":36,
+"views":37,
 "likes":1,
 "duration":1437,
 "tags":[],
@@ -1443,7 +1464,7 @@
 {
 "uid":"zya7636",
 "title":"جلسه ششم هوش مصنوعی: جنگل تصادفی",
-"views":41,
+"views":42,
 "likes":1,
 "duration":1123,
 "tags":[
@@ -1525,7 +1546,7 @@
 {
 "uid":"dnyn8tn",
 "title":"جلسه دوم هوش مصنوعی: آینده پژوهی",
-"views":32,
+"views":33,
 "likes":0,
 "duration":1148,
 "tags":[
