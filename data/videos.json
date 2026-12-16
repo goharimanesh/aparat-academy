@@ -1,8 +1,8 @@
 {
 "_note":"این فایل به‌صورت خودکار با scripts/aparat_sync.py ساخته می‌شود.",
 "channel":"goharimanesh",
-"generated":"2026-12-15T13:59:19Z",
-"count":791,
+"generated":"2026-12-16T08:37:55Z",
+"count":792,
 "series":[
 {
 "id":"endnote",
@@ -430,7 +430,7 @@
 {
 "id":"robots-intro",
 "title":"آشنایی با ربات‌ها و نرم‌افزارهای رباتیک",
-"count":14,
+"count":15,
 "cat":"robotics",
 "uids":[
 "s4925nb",
@@ -446,10 +446,11 @@
 "ctc5234",
 "utdj66u",
 "mjm101m",
-"nefr234"
+"nefr234",
+"bzk46s1"
 ],
-"views":3258,
-"duration":16448
+"views":3259,
+"duration":17440
 },
 {
 "id":"vib-lab",
@@ -626,7 +627,7 @@
 "izxe7xk",
 "ddk3a12"
 ],
-"views":1873,
+"views":1877,
 "duration":27976
 },
 {
@@ -958,9 +959,25 @@
 ],
 "videos":[
 {
+"uid":"bzk46s1",
+"title":"رباتیک جلسه دهم، بخش اول:  مقدمه ای بر سینماتیک مستقیم و معکوس ربات اسکارا",
+"views":1,
+"likes":0,
+"duration":992,
+"tags":[],
+"desc":"",
+"poster":"https://static.cdn.asset.aparat.com/avt/74790044-9393-l__7721.jpg?width=900&quality=90&secret=kre5TvOvID3RWiFeHqeHHw",
+"aparat_cat":"تحصیلات و یادگیری",
+"jdate":"1405/09/24",
+"time":"23:12",
+"ts":140509242312,
+"cat":"robotics",
+"series":"robots-intro"
+},
+{
 "uid":"ddk3a12",
 "title":"سیستم‌های اندازه‌گیری و کنترل | جلسه 16:  آشنایی با مدیاپایپ",
-"views":0,
+"views":2,
 "likes":0,
 "duration":989,
 "tags":[
@@ -1212,7 +1229,7 @@
 {
 "uid":"susk356",
 "title":"سیستم‌های اندازه‌گیری و کنترل | جلسه 9: اندازه گیری فشار",
-"views":17,
+"views":18,
 "likes":0,
 "duration":1731,
 "tags":[],
@@ -1260,7 +1277,7 @@
 {
 "uid":"nsdx491",
 "title":"سیستم‌های اندازه‌گیری و کنترل | جلسه 8: اندازه گیری دما",
-"views":14,
+"views":15,
 "likes":0,
 "duration":926,
 "tags":[
@@ -1464,7 +1481,7 @@
 {
 "uid":"zya7636",
 "title":"جلسه ششم هوش مصنوعی: جنگل تصادفی",
-"views":42,
+"views":44,
 "likes":1,
 "duration":1123,
 "tags":[
@@ -1546,7 +1563,7 @@
 {
 "uid":"dnyn8tn",
 "title":"جلسه دوم هوش مصنوعی: آینده پژوهی",
-"views":33,
+"views":34,
 "likes":0,
 "duration":1148,
 "tags":[
@@ -1565,7 +1582,7 @@
 {
 "uid":"brd7z0z",
 "title":"جلسه اول هوش مصنوعی: نقشه راه در  مهندس مکانیک (مقدمه)",
-"views":51,
+"views":52,
 "likes":0,
 "duration":1346,
 "tags":[
