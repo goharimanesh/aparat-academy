@@ -1,7 +1,7 @@
 {
 "_note":"این فایل به‌صورت خودکار با scripts/aparat_sync.py ساخته می‌شود.",
 "channel":"goharimanesh",
-"generated":"2026-12-19T17:12:31Z",
+"generated":"2026-12-19T21:23:44Z",
 "count":792,
 "series":[
 {
@@ -653,7 +653,7 @@
 "hna2566",
 "oeb53l4"
 ],
-"views":1866,
+"views":1868,
 "duration":28140
 },
 {
@@ -1195,7 +1195,7 @@
 {
 "uid":"hna2566",
 "title":"پادکست جلسه سوم درس ریاضی مهندسی پیشرفته: مفاهیم کلیدی جبر خطی",
-"views":22,
+"views":23,
 "likes":0,
 "duration":4322,
 "tags":[
@@ -1361,7 +1361,7 @@
 {
 "uid":"rpx2mue",
 "title":"پادکست جلسه اول مکاترونیک1: نقشه راه",
-"views":33,
+"views":34,
 "likes":1,
 "duration":895,
 "tags":[],
@@ -1377,7 +1377,7 @@
 {
 "uid":"mkx2b85",
 "title":"پادکست جلسه اول درس ریاضی مهندسی پیشرفته: نقشه راه",
-"views":45,
+"views":46,
 "likes":0,
 "duration":1276,
 "tags":[],
