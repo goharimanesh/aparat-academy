@@ -1,7 +1,7 @@
 {
 "_note":"این فایل به‌صورت خودکار با scripts/aparat_sync.py ساخته می‌شود.",
 "channel":"goharimanesh",
-"generated":"2026-12-21T15:31:26Z",
+"generated":"2026-12-22T00:40:40Z",
 "count":792,
 "series":[
 {
@@ -1049,7 +1049,7 @@
 {
 "uid":"yvdan7p",
 "title":"مدل سازی بک ربات تک چرخ با استفاده از هوش مصنوعی ADAM",
-"views":21,
+"views":22,
 "likes":0,
 "duration":89,
 "tags":[],
@@ -1465,7 +1465,7 @@
 {
 "uid":"kbwws55",
 "title":"جلسه هفتم هوش مصنوعی: تحلیل داده و طراحی آزمایش",
-"views":43,
+"views":44,
 "likes":1,
 "duration":1437,
 "tags":[],
