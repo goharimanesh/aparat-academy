@@ -1,7 +1,7 @@
 {
 "_note":"این فایل به‌صورت خودکار با scripts/aparat_sync.py ساخته می‌شود.",
 "channel":"goharimanesh",
-"generated":"2026-12-22T23:11:28Z",
+"generated":"2026-12-23T06:06:26Z",
 "count":792,
 "series":[
 {
@@ -580,7 +580,7 @@
 "foz14du",
 "kayc4u9"
 ],
-"views":2130,
+"views":2131,
 "duration":6630
 },
 {
@@ -1163,7 +1163,7 @@
 {
 "uid":"kayc4u9",
 "title":"پادکست جلسه هفتم رباتیک: سینماتیک معکوس و رباتهای همکار",
-"views":8,
+"views":9,
 "likes":0,
 "duration":752,
 "tags":[],
@@ -1481,7 +1481,7 @@
 {
 "uid":"zya7636",
 "title":"جلسه ششم هوش مصنوعی: جنگل تصادفی",
-"views":48,
+"views":49,
 "likes":1,
 "duration":1123,
 "tags":[
@@ -1499,7 +1499,7 @@
 {
 "uid":"fieas2e",
 "title":"جلسه پنجم هوش مصنوعی: رگرسیون و طبقه بندی",
-"views":28,
+"views":29,
 "likes":1,
 "duration":1154,
 "tags":[],
