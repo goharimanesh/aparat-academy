@@ -1,7 +1,7 @@
 {
 "_note":"این فایل به‌صورت خودکار با scripts/aparat_sync.py ساخته می‌شود.",
 "channel":"goharimanesh",
-"generated":"2026-12-25T22:59:08Z",
+"generated":"2026-12-26T05:58:52Z",
 "count":792,
 "series":[
 {
@@ -653,7 +653,7 @@
 "hna2566",
 "oeb53l4"
 ],
-"views":1872,
+"views":1873,
 "duration":28140
 },
 {
@@ -940,7 +940,7 @@
 "tef53n4",
 "jzvouam"
 ],
-"views":209,
+"views":210,
 "duration":6024
 },
 {
@@ -1213,7 +1213,7 @@
 {
 "uid":"tef53n4",
 "title":"پادکست جلسه سوم مکاترونیک 1: مفاهیک کلیدی سنسورها",
-"views":19,
+"views":20,
 "likes":0,
 "duration":880,
 "tags":[],
@@ -1377,7 +1377,7 @@
 {
 "uid":"mkx2b85",
 "title":"پادکست جلسه اول درس ریاضی مهندسی پیشرفته: نقشه راه",
-"views":48,
+"views":49,
 "likes":0,
 "duration":1276,
 "tags":[],
