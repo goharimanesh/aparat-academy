@@ -1,7 +1,7 @@
 {
 "_note":"این فایل به‌صورت خودکار با scripts/aparat_sync.py ساخته می‌شود.",
 "channel":"goharimanesh",
-"generated":"2026-12-29T20:00:26Z",
+"generated":"2026-12-30T06:36:45Z",
 "count":792,
 "series":[
 {
@@ -627,7 +627,7 @@
 "izxe7xk",
 "ddk3a12"
 ],
-"views":1912,
+"views":1913,
 "duration":27976
 },
 {
@@ -1049,7 +1049,7 @@
 {
 "uid":"yvdan7p",
 "title":"مدل سازی بک ربات تک چرخ با استفاده از هوش مصنوعی ADAM",
-"views":25,
+"views":26,
 "likes":0,
 "duration":89,
 "tags":[],
@@ -1065,7 +1065,7 @@
 {
 "uid":"cssp5c1",
 "title":"سیستم‌های اندازه‌گیری و کنترل | جلسه 10: سنسور فاصله سنج اولتراسونیک HC-SR04",
-"views":13,
+"views":14,
 "likes":0,
 "duration":1070,
 "tags":[],
